@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Татьяна — недвижимость в Екатеринбурге</title>
+<meta name="claude:search" content="Лендинг риелтора Татьяны в Екатеринбурге: покупка и продажа квартир, новостройки, дома и участки, ипотека. Тёмно-синий фон, золотые акценты, заголовки с засечками. Есть услуги, портфолио объектов, отзывы и кнопки WhatsApp и Telegram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d1b3a;--navy2:#13264d;--ink:#0b1630;--gold:#c2a15f;--gold2:#a98845;--ivory:#f6f3ec;--white:#fff;--muted:#5c6579;
+--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;padding:16px 32px;background:var(--gold);color:var(--ink);font-weight:600;text-decoration:none;border:1px solid var(--gold);transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:var(--gold)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.4)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:var(--white);overflow:hidden;min-height:92vh;display:flex;flex-direction:column}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:26px 0}
+.logo{font-family:var(--serif);font-size:26px;font-weight:700;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--gold)}
+.bar nav{display:flex;gap:28px;font-size:15px}
+.bar nav a{text-decoration:none;opacity:.8}
+.bar nav a:hover{opacity:1;color:var(--gold)}
+.hero-body{flex:1;display:flex;align-items:center;padding:48px 0 220px;position:relative;z-index:2}
+.hero h1{font-size:clamp(46px,8vw,96px);max-width:11ch;letter-spacing:-.01em}
+.hero p{font-size:clamp(18px,2.2vw,22px);max-width:34em;margin:28px 0 40px;color:#d3d9e8}
+.hero .acts{display:flex;gap:16px;flex-wrap:wrap}
+.skyline{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;z-index:1;display:block}
+
+/* sections */
+section{padding:104px 0}
+.head{max-width:640px;margin-bottom:56px}
+.head h2{font-size:clamp(34px,5vw,54px)}
+.head p{color:var(--muted);margin:16px 0 0}
+.services{background:var(--ivory)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0;border-top:1px solid #d9d2c1}
+.svc div{padding:32px 32px 32px 0;border-bottom:1px solid #d9d2c1}
+.svc h3{font-size:28px;margin-bottom:8px}
+.svc p{margin:0;color:var(--muted);max-width:30em}
+.why{background:var(--navy);color:var(--white)}
+.why .head p{color:#b9c2d8}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:48px}
+.why-grid h3{font-size:30px;color:var(--gold);margin-bottom:12px;padding-top:18px;border-top:2px solid var(--gold)}
+.why-grid p{margin:0;color:#d3d9e8}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.ph{position:relative;min-height:240px;background:linear-gradient(135deg,#1a2f5c,#0d1b3a);color:#cdd5e8;display:flex;align-items:flex-end;padding:20px;overflow:hidden}
+.ph::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(194,161,95,.07) 0 2px,transparent 2px 18px)}
+.ph b{position:relative;font-family:var(--serif);font-size:22px;font-weight:600;color:var(--white);display:block}
+.ph small{position:relative;display:block;font-size:14px;color:var(--gold)}
+.ph:nth-child(1){grid-column:span 3;min-height:340px}
+.ph:nth-child(2){grid-column:span 3;min-height:340px}
+.ph:nth-child(n+3){grid-column:span 2}
+.note{margin:20px 0 0;font-size:14px;color:var(--muted)}
+.reviews{background:var(--ivory)}
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
+.rev blockquote{margin:0;background:var(--white);padding:36px;border-left:3px solid var(--gold)}
+.rev blockquote p{margin:0 0 24px;font-family:var(--serif);font-size:22px;line-height:1.45}
+.rev cite{font-style:normal;font-size:15px;color:var(--muted)}
+.rev cite b{display:block;color:var(--ink);font-weight:600}
+.contact{background:var(--ink);color:var(--white);text-align:center}
+.contact h2{font-size:clamp(34px,5vw,56px);max-width:16ch;margin:0 auto 18px}
+.contact p{color:#b9c2d8;max-width:30em;margin:0 auto 36px}
+.contact .acts{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn.wa{background:#25a65a;border-color:#25a65a;color:#fff}
+.btn.wa:hover{background:transparent;color:#4cd283}
+.btn.tg{background:#2b8fd1;border-color:#2b8fd1;color:#fff}
+.btn.tg:hover{background:transparent;color:#5db4ee}
+footer{background:var(--ink);color:#7f8aa6;text-align:center;font-size:14px;padding:0 24px 40px}
+@media(max-width:760px){
+ .bar nav{display:none}
+ section{padding:72px 0}
+ .hero-body{padding-bottom:150px}
+ .gal{grid-template-columns:1fr 1fr}
+ .ph:nth-child(n){grid-column:span 1;min-height:200px}
+ .ph:nth-child(1){grid-column:span 2}
+ .svc div{padding-right:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap bar">
+  <a class="logo" href="#top">Татьяна<span>.</span></a>
+  <nav><a href="#services">Услуги</a><a href="#why">Почему я</a><a href="#portfolio">Портфолио</a><a href="#reviews">Отзывы</a><a href="#contact">Контакты</a></nav>
+ </div>
+ <div class="wrap hero-body" id="top">
+  <div>
+   <h1>Недвижимость в Екатеринбурге</h1>
+   <p>Полное сопровождение сделки. Помощь с ипотекой. Работа с новостройками.</p>
+   <div class="acts"><a class="btn" href="#contact">Подобрать квартиру</a><a class="btn ghost" href="#portfolio">Смотреть объекты</a></div>
+  </div>
+ </div>
+ <svg class="skyline" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true" fill="none" stroke="#c2a15f" stroke-width="1.6" stroke-linejoin="round">
+  <path d="M0 200V150h50v-30h40v30h30V90h46v60h34v-50h40v50h26V60h52v90h30v-40h44v40h36V30h6V10h4v20h6v120h34v-70h50v70h30v-40h42v40h28V80h56v70h32v-30h40v30h30V50h48v100h30v-60h44v60h40v-90h50v90h34v-40h40v40h30V70h54v80h30v-50h46v50h38V110h44v40h34v-60h40v60h50v50"/>
+  <path d="M0 200V170h90v-20h60v20h120v-14h80v14h140v-22h70v22h160v-16h90v16h150v-24h60v24h140v-12h100v12h130v-18h50v18h100v30" opacity=".45"/>
+  <path d="M0 200h1440v1H0z" fill="#0d1b3a" stroke="none"/>
+ </svg>
+</header>
+
+<main>
+<section class="services" id="services"><div class="wrap">
+ <div class="head"><h2>Услуги</h2><p>Беру на себя поиск, проверку и оформление, чтобы вы занимались только выбором.</p></div>
+ <div class="svc">
+  <div><h3>Покупка и продажа</h3><p>Подбор вариантов под ваш бюджет, оценка рынка, показы и переговоры о цене.</p></div>
+  <div><h3>Сопровождение сделки</h3><p>Проверка документов и продавца, юридическая чистота, расчёты и передача ключей.</p></div>
+  <div><h3>Новостройки</h3><p>Выбор застройщика и планировки, проверка разрешений, помощь с договором.</p></div>
+  <div><h3>Дома и участки</h3><p>Загородная недвижимость в Екатеринбурге и области: коммуникации, права, границы.</p></div>
+  <div><h3>Ипотека</h3><p>Подбор программы и банка, подача заявки, одобрение и сопровождение до регистрации.</p></div>
+ </div>
+</div></section>
+
+<section class="why" id="why"><div class="wrap">
+ <div class="head"><h2>Почему я</h2><p>Покупка жилья — одно из самых больших решений. Моя задача — чтобы оно было спокойным.</p></div>
+ <div class="why-grid">
+  <div><h3>Опыт</h3><p>Знаю рынок Екатеринбурга по районам, застройщикам и ценам, поэтому вижу риски до того, как они станут проблемой.</p></div>
+  <div><h3>Индивидуальный подход</h3><p>Сначала слушаю: бюджет, семья, сроки, цели. Предлагаю только те варианты, которые вам действительно подходят.</p></div>
+  <div><h3>Честность</h3><p>Говорю как есть: о минусах объекта, реальной цене и сроках. Все условия фиксируем до сделки.</p></div>
+ </div>
+</div></section>
+
+<section id="portfolio"><div class="wrap">
+ <div class="head"><h2>Портфолио</h2><p>Объекты, с которыми я работала.</p></div>
+ <div class="gal">
+  <div class="ph"><div><b>Квартира в центре</b><small>Фото объекта</small></div></div>
+  <div class="ph"><div><b>Новостройка, ЖК</b><small>Фото объекта</small></div></div>
+  <div class="ph"><div><b>Загородный дом</b><small>Фото объекта</small></div></div>
+  <div class="ph"><div><b>Двухкомнатная квартира</b><small>Фото объекта</small></div></div>
+  <div class="ph"><div><b>Земельный участок</b><small>Фото объекта</small></div></div>
+ </div>
+ <p class="note">Здесь появятся фотографии реальных объектов.</p>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+ <div class="head"><h2>Отзывы клиентов</h2></div>
+ <div class="rev">
+  <blockquote><p>«Купили квартиру в новостройке с ипотекой. Татьяна проверила застройщика и договор, всё прошло без нервов.»</p><cite><b>Анна и Сергей</b>Покупка новостройки</cite></blockquote>
+  <blockquote><p>«Продали старую квартиру быстрее, чем рассчитывали, и по хорошей цене. Всё объясняла честно, без лишних обещаний.»</p><cite><b>Ольга М.</b>Продажа квартиры</cite></blockquote>
+  <blockquote><p>«Искали дом за городом. Татьяна отсеяла неудачные варианты и помогла с документами на участок.»</p><cite><b>Дмитрий К.</b>Покупка дома</cite></blockquote>
+ </div>
+ <p class="note">Тексты отзывов — образцы, замените их на реальные.</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <h2>Расскажите, какую недвижимость ищете</h2>
+ <p>Напишите в удобный мессенджер, и я подберу варианты под ваш бюджет и задачи.</p>
+ <div class="acts">
+  <a class="btn wa" href="https://wa.me/79000000000" target="_blank" rel="noopener">Написать в WhatsApp</a>
+  <a class="btn tg" href="https://t.me/username" target="_blank" rel="noopener">Написать в Telegram</a>
+ </div>
+</div></section>
+</main>
+<footer>© Татьяна, риелтор. Екатеринбург</footer>
+</body>
+</html>
